@@ -4,5 +4,20 @@
     box-sizing: border-box;
 }
 html,body{
+    height: 100vh;
+    width: 100vw;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 24px;
+}
+nav .links{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+    padding-right: 20px;
 }
